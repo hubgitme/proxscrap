@@ -64,7 +64,6 @@ https://t.me/proxy?server=46.225.253.114&port=8443&secret=dd104462821249bd7ac519
 https://t.me/proxy?server=46.62.224.5&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=48.mt.p6.fo.s.u.44-94-14-4.ir&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=49.12.202.233&port=443&secret=ee60ea8414ba3ba0bac871bda995833ecc69722e6e6973332e726f
-https://t.me/proxy?server=49.12.211.210&port=443&secret=dd79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=49.13.59.213&port=8443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
 https://t.me/proxy?server=5.222.1.17&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -90,6 +89,7 @@ https://t.me/proxy?server=5.222.35.117&port=8443&secret=dd104462821249bd7ac51913
 https://t.me/proxy?server=5.222.43.76&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.48.88&port=7443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.49.21&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.51.84&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.222.55.161&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=5.222.56.64&port=7443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.57.101&port=7443&secret=79e344818749bd7ac519130220c25d09
@@ -245,6 +245,7 @@ https://t.me/proxy?server=cdn.viasplit.com&port=8443&secret=dd71889eb517157210d6
 https://t.me/proxy?server=chai.mikham.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=char.ionox.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=checker-mizban.dablecheckz.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=co.uk.ge.pd.nt.k.e.78.44-207-58.ir&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=company.ferdosisets.info&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275
 https://t.me/proxy?server=craft.malavanann.co.uk&port=2083&secret=79e344818749bd7ac519130220c25d09
@@ -309,9 +310,9 @@ https://t.me/proxy?server=jhndoes.co.uk&port=8443&secret=79e344818749bd7ac519130
 https://t.me/proxy?server=jhndoes.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=jy7nf.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=khamenei.ir.handmadeisf.ir&port=443&secret=ee1a499af9a7a18282da82e30714402e157777772e6165726f666c6f742e7275
+https://t.me/proxy?server=khh2.bogod.ir&port=2095&secret=dddd3c008fbd270f0293f19d12fa0cc623
 https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c
 https://t.me/proxy?server=lok1atomi.pr.deampro.pw&port=443&secret=ee85e36b1fea9add1b2b9de8996259df0f662d70312d733031352d3934356139666164653832312d3162623736356263333438612e6c6f6b3161746f6d692e70722e6465616d70726f2e7077
-https://t.me/proxy?server=m.lumenpost.top&port=443&secret=eeadb7cfebd78712e71db745c9da7281b16d2e6c756d656e706f73742e746f70
 https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
 https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
@@ -414,6 +415,7 @@ https://t.me/proxy?server=tg8.lava-pro.ru&port=443&secret=eef03739c4c35cebd9fb87
 https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b
 https://t.me/proxy?server=uk-02.rrhosting.eu&port=7960&secret=ee6670c1d7f2cb97920f59142e6044d4567777772e676f6f676c652e636f6d
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=urn5.bogod.ir&port=9443&secret=dd9a6d1623f738d5c891e82e4f93bf14b5
 https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
 https://t.me/proxy?server=vasle.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09
@@ -425,12 +427,12 @@ https://t.me/proxy?server=webo-cloud.reglator-co.space&port=1919&secret=ec742282
 https://t.me/proxy?server=whatsyourname.laniva.ir&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=winter.lavazem2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=winter.lavazem2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=wood.kufrel.ir&port=443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=woyowoyo.ebdoradoq.info&port=6600&secret=d88db99ee3721f0fcb40a4ff63b5cd28
 https://t.me/proxy?server=ws24.ir.sam-pars.ir.hamann-motorsports.ir.ip-market.ir.norden-co.com.misaghtalayieh.ir.tiwall.io.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=www.esantion.info&port=2020&secret=00000000000000000000000000000000
 https://t.me/proxy?server=www.esantion.info&port=443&secret=00000000000000000000000000000000
 https://t.me/proxy?server=www.firoeeni.info&port=8443&secret=104462821249bd7ac519130220c8dd09
-https://t.me/proxy?server=www.www.360r.ir&port=443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65
 https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574
 https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
