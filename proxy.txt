@@ -1,6 +1,7 @@
 https://t.me/proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=103.240.197.251&port=443&secret=4cf2670beb1cb831f13cfba2ebbc56a3
 https://t.me/proxy?server=107.161.86.86&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=109.70.74.92&port=2087&secret=d711588a715dec832e4f21d88f9f292e
 https://t.me/proxy?server=11.new1.ramkal12.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=112u.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=116.202.10.213&port=8443&secret=104462821249bd7ac519130220c25d09
@@ -102,7 +103,6 @@ https://t.me/proxy?server=5.222.35.117&port=8443&secret=dd104462821249bd7ac51913
 https://t.me/proxy?server=5.222.38.9&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=5.222.51.84&port=7443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.55.116&port=8443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=5.222.55.161&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=5.222.55.34&port=7443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.56.39&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=5.222.57.202&port=8443&secret=dd3480844ce48411839400000000000000
@@ -358,14 +358,12 @@ https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee88887777666655
 https://t.me/proxy?server=last-of-you.sillakhor.info&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=leomessi.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=lok1atomi.pr.deampro.pw&port=443&secret=ee85e36b1fea9add1b2b9de8996259df0f662d70312d733031352d3934356139666164653832312d3162623736356263333438612e6c6f6b3161746f6d692e70722e6465616d70726f2e7077
-https://t.me/proxy?server=m3.badwwiwn.win&port=443&secret=eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275
 https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
 https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 https://t.me/proxy?server=microsoft.com.you-you.cv&port=443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=microsoft.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q==
 https://t.me/proxy?server=mizban-p.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275
 https://t.me/proxy?server=mogokoko.mazhol.info&port=6600&secret=d88db99ee3721f0fcb40a4ff63b5cd28
 https://t.me/proxy?server=moon.fanzon.co.uk&port=2096&secret=ee79e344818749bd7ac519130220c25d096d6f6f6e2e66616e7a6f6e2e636f2e756b
 https://t.me/proxy?server=moon.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d
@@ -440,9 +438,7 @@ https://t.me/proxy?server=srv-kxxfsa.sitadel.shop&port=443&secret=ee53b19b60a706
 https://t.me/proxy?server=srv-npmhgf.fxarzna.shop&port=443&secret=eea552cf103e61cc71148a1a06d828b27e646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=srv-oowshw.smbiran.shop&port=443&secret=ee34f951f4eb7c490e26873500839bc4a1646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=srv-pyibmm.nova-seacology-2.shop&port=443&secret=ee1fe78b9f487641571195c4af28b40351646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=srv-usmnwd.novixproxy.site&port=443&secret=ee1fe78b9f487641571195c4af28b40351646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70
-https://t.me/proxy?server=static.b-telega.shop&port=443&secret=eec9f4da3fdfbfccdb13cd63d487b4804273746f72652e737465616d706f77657265642e636f6d
 https://t.me/proxy?server=status.munfa.ir&port=443&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=support.infinityhalo.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09
