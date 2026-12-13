@@ -1,4 +1,4 @@
-# 📊 نتایج استخراج: (آخرین بروزرسانی: 03:01 22-09-1405)
+# 📊 نتایج استخراج: (آخرین بروزرسانی: 09:01 22-09-1405)
 
 
 
@@ -40,26 +40,26 @@
 
 | # | سرور (Server) | پورت (Port) | وضعیت | لینک پروکسی |
 |---|---------------|-------------|-------|-------------|
-| 1 | `87.248.144.222` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.222&port=8880&secret=dd1603010200010001fc030386e24c3add) |
-| 2 | `87.248.144.217` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.217&port=8880&secret=dd1603010200010001fc030386e24c3add) |
-| 3 | `server3.esantion.info` | `2020` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=server3.esantion.info&port=2020&secret=00000000000000000000000000000000) |
-| 4 | `roto.sincevidaokthen.co.uk` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7) |
-| 5 | `172.239.237.65` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=172.239.237.65&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 6 | `172.239.117.48` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=172.239.117.48&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 7 | `83.243.86.86` | `7443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=83.243.86.86&port=7443&secret=79e344818749bd7ac519130220c25d09) |
-| 8 | `65.109.98.231` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 9 | `fable.ashwren.xyz` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=fable.ashwren.xyz&port=8443&secret=ee639c86e8980a547e7797252e8649fb55786170692e6f7a6f6e2e7275) |
-| 10 | `roy.gamerha.co.uk` | `23` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267) |
-| 11 | `91.107.240.173` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=91.107.240.173&port=443&secret=f4413c17777a0b2654e88f47268d9370) |
-| 12 | `87.248.144.191` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.191&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 13 | `85.93.6.151` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.93.6.151&port=443&secret=eebaed438d54fe5055290134740fe38b467777772e6769746875622e636f6d) |
-| 14 | `00c.ir.meli-n13.info` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=00c.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 15 | `176.117.107.168` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=176.117.107.168&port=443&secret=ee231748d6b9c521384b0d8f1a143005e17777772e636c6f7564666c6172652e636f6d) |
-| 16 | `62.60.184.27` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.27&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 17 | `85.133.219.25` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.25&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 18 | `62.60.184.65` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.65&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 19 | `quartz-6p8v-ridge-53.matialz.ir` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=quartz-6p8v-ridge-53.matialz.ir&port=8880&secret=ee1a0aa749f0f5e8b09db4a4bec06371b3686172626f722d3978346b2d736c6174652d36382e6d617469616c7a2e6972) |
-| 20 | `core.proxynet.one` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65) |
+| 1 | `62.60.184.19` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.19&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 2 | `birchthistle.heronglade.space` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=birchthistle.heronglade.space&port=443&secret=eec1ab0b1065a44903830154f02147de25626972636874686973746c652e6865726f6e676c6164652e7370616365) |
+| 3 | `server.api.mur-mur.cv` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=server.api.mur-mur.cv&port=443&secret=1603010200010001fc030386e24c3add) |
+| 4 | `85.133.219.34` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 5 | `its.fastprx.co.uk` | `2086` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27) |
+| 6 | `figtulip.velvetwindow.cc` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=figtulip.velvetwindow.cc&port=8443&secret=ee5f530c249f9033b788dfb76b2cdb19f666696774756c69702e76656c76657477696e646f772e6363) |
+| 7 | `88.99.211.3` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=88.99.211.3&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 8 | `87.248.144.220` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.220&port=8880&secret=dd104462821249bd7ac519130220c25d09) |
+| 9 | `google.com.net.rotinwest.com` | `44300` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=google.com.net.rotinwest.com&port=44300&secret=10400103324995b07c030386e886e7f1) |
+| 10 | `62.60.184.22` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 11 | `62.60.184.27` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.27&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 12 | `145.225.91.60` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=145.225.91.60&port=443&secret=ee3b9a998f2ec77129e5e848ca059edaf8636c6f7564666c6172652e636f6d) |
+| 13 | `198.44.56.46` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=198.44.56.46&port=443&secret=ee623145300dc62f48ed2f253070371de07777772e636c6f7564666c6172652e636f6d) |
+| 14 | `87.248.144.188` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.188&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 15 | `ir.planet35.com` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=ir.planet35.com&port=443&secret=dd9abba50e5313be58e5e1c7a2858b0376) |
+| 16 | `79.137.196.223` | `13443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=79.137.196.223&port=13443&secret=eee06596f5753c0dc9b56fe4864a4665e57777772e636c6f7564666c6172652e636f6d) |
+| 17 | `103.161.35.56` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=103.161.35.56&port=443&secret=dd79e7010200010007f0030386e24c3add) |
+| 18 | `agony.drudgery.intermarriage.teleseryestvheaven.com` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=agony.drudgery.intermarriage.teleseryestvheaven.com&port=443&secret=ee682a1cf1a5aac21db73a0900efc5a82f647a656e2e7275) |
+| 19 | `79.137.196.223` | `20443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=79.137.196.223&port=20443&secret=ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d) |
+| 20 | `87.248.144.214` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.214&port=8880&secret=dd79e344818749bd7ac519130220c25d09) |
 
 
 > **💡 نکته**: این جدول فقط نمونه‌ای از پروکسی‌هاست. برای دسترسی به لیست کامل و به‌روز، فایل [proxy.txt](proxy.txt) را دانلود کنید.
