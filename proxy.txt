@@ -1,6 +1,7 @@
 https://t.me/proxy?server=1.1.1.1.forwarding-co.site&port=443&secret=00000000000000000000000000000000
 https://t.me/proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
 https://t.me/proxy?server=11.new1.ramkal12.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=144.31.235.196&port=443&secret=ebc827d6fc89b9506f04abbccc4a027e
 https://t.me/proxy?server=145.225.77.90&port=443&secret=eece6599c258292367a808bd07e165e492636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=145.225.77.97&port=443&secret=eeb1bf2e0d740859f6262c1f21b76c601c636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=145.225.88.18&port=443&secret=ee84b31a54b405e218167d638798eb2706636c6f7564666c6172652e636f6d
@@ -22,6 +23,7 @@ https://t.me/proxy?server=176.98.181.232&port=444&secret=bbadf65cfea24fd89cdb7a1
 https://t.me/proxy?server=17fh.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=185.166.152.208&port=8443&secret=eeda7b196690e0301b21c086c175f9165370312e696b6f726b612e736273
 https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=185.250.45.21&port=443&secret=505d0c16627bbabdd6c0635752a2f803
 https://t.me/proxy?server=185.99.135.31&port=4430&secret=ee6f5287d83bff30ca701993886bb4acd67777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=188.40.68.147&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
@@ -164,9 +166,7 @@ https://t.me/proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130
 https://t.me/proxy?server=85.133.196.35&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=85.133.196.45&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=85.133.196.55&port=8443&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.60&port=8443&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.75&port=8443&secret=104462821249bd7ac519130220c25d09
@@ -193,6 +193,7 @@ https://t.me/proxy?server=85.133.219.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.35&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.41&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.42&port=8443&secret=104462821249bd7ac519130220c25d09
@@ -448,7 +449,6 @@ https://t.me/proxy?server=www.gaallery.garden&port=44300&secret=88e462779949db7e
 https://t.me/proxy?server=www.mtp-roto.info&port=8443&secret=104462821249bd7ac519130220c8dd09
 https://t.me/proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
-https://t.me/proxy?server=xn---------------------------------chetori-ugkpercdi.gandhi-kimris-------www.0.ir.fuzqem.ir&port=6&secret=7gAAAAAAAAAAAAAAAAAAAABwZXRyb3ZpY2gucnU=
 https://t.me/proxy?server=xn---------------------------------chetori-ugkpercdi.gandhi-kimris-------www.0.ir.fuzqem.ir&port=6&secret=ee00000000000000000000000000000000706574726f766963682e7275
 https://t.me/proxy?server=yyfdchiyf.co.uk&port=443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
