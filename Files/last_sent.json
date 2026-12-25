@@ -1,21 +1,5 @@
 [
  {
-  "link": "https://t.me/proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
-  "sent_at": "2026-12-23T20:01:02.547491+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=proxy.irmnets.com&port=4366&secret=dd79e344818749bd7ac519130220c25d09",
-  "sent_at": "2026-12-23T20:01:02.547491+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b",
-  "sent_at": "2026-12-23T20:01:02.547491+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=45.43.92.149&port=443&secret=dd91e22862830fa52c8ccba7309574af6b",
-  "sent_at": "2026-12-23T20:01:02.547491+00:00"
- },
- {
   "link": "https://t.me/proxy?server=62.60.223.60&port=8080&secret=104462821249bd7ac519130220c25d09",
   "sent_at": "2026-12-23T22:00:58.547843+00:00"
  },
@@ -398,5 +382,21 @@
  {
   "link": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09",
   "sent_at": "2026-12-25T20:00:57.142532+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=209.94.62.224&port=443&secret=ee37d89185cc2c0d277a5506e5f18325b1636c6f7564666c6172652e636f6d",
+  "sent_at": "2026-12-25T22:00:57.789323+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=209.50.60.95&port=443&secret=ee89b6f6c9fd067a955fd12ca4c158ec00636c6f7564666c6172652e636f6d",
+  "sent_at": "2026-12-25T22:00:57.789323+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=209.50.62.158&port=443&secret=ee3db86f433b3aeb5c115185432b0ca1db636c6f7564666c6172652e636f6d",
+  "sent_at": "2026-12-25T22:00:57.789323+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=209.94.61.107&port=443&secret=ee74f6feeccaba4ced3c2057328addd5b6636c6f7564666c6172652e636f6d",
+  "sent_at": "2026-12-25T22:00:57.789323+00:00"
  }
 ]
