@@ -1,21 +1,5 @@
 [
  {
-  "link": "https://t.me/proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d",
-  "sent_at": "2026-12-26T16:00:58.622714+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b",
-  "sent_at": "2026-12-26T16:00:58.622714+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
-  "sent_at": "2026-12-26T16:00:58.622714+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=66.187.6.244&port=8443&secret=eed6d155dc3f345d60f8dfd04fd23d003b646c2e676f6f676c652e636f6d",
-  "sent_at": "2026-12-26T16:00:58.622714+00:00"
- },
- {
   "link": "https://t.me/proxy?server=108.130.22.147&port=23&secret=ddeed0e0e0de0de00e000e00e0ee0e0e02",
   "sent_at": "2026-12-26T18:01:01.391254+00:00"
  },
@@ -398,5 +382,21 @@
  {
   "link": "https://t.me/proxy?server=94.237.55.254&port=443&secret=ee46df10bc2c2857f92819ddbdbdc7fde8636c6f7564666c6172652e636f6d",
   "sent_at": "2026-12-28T18:00:57.242024+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=web.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
+  "sent_at": "2026-12-28T20:00:55.304974+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=62.60.223.125&port=8443&secret=104462821249bd7ac519130220c25d09",
+  "sent_at": "2026-12-28T20:00:55.304974+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=85.133.219.37&port=8443&secret=104462821249bd7ac519130220c25d09",
+  "sent_at": "2026-12-28T20:00:55.304974+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=5.175.232.77&port=443&secret=eedfe457cc357ec568fa0ef1721c06d1947777772e636c6f7564666c6172652e636f6d",
+  "sent_at": "2026-12-28T20:00:55.304974+00:00"
  }
 ]
