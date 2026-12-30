@@ -1,21 +1,5 @@
 [
  {
-  "link": "https://t.me/proxy?server=66.187.6.244&port=8443&secret=eed6d155dc3f345d60f8dfd04fd23d003b646c2e676f6f676c652e636f6d",
-  "sent_at": "2026-12-28T00:00:56.192530+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=209.94.61.107&port=443&secret=ee74f6feeccaba4ced3c2057328addd5b6636c6f7564666c6172652e636f6d",
-  "sent_at": "2026-12-28T00:00:56.192530+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d",
-  "sent_at": "2026-12-28T00:00:56.192530+00:00"
- },
- {
-  "link": "https://t.me/proxy?server=upd.road-digger.info&port=443&secret=dd89e344818749bd7ac121330220c25d09",
-  "sent_at": "2026-12-28T00:00:56.192530+00:00"
- },
- {
   "link": "https://t.me/proxy?server=209.50.60.95&port=443&secret=ee89b6f6c9fd067a955fd12ca4c158ec00636c6f7564666c6172652e636f6d",
   "sent_at": "2026-12-28T02:00:57.494260+00:00"
  },
@@ -398,5 +382,21 @@
  {
   "link": "https://t.me/proxy?server=153.70.231.49&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd164726976652e676f6f676c652e636f6d",
   "sent_at": "2026-12-30T00:00:55.077241+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=95.111.213.59&port=443&secret=ee3db86f433b3aeb5c115185432b0ca1db636c6f7564666c6172652e636f6d",
+  "sent_at": "2026-12-30T02:01:00.130401+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=153.70.231.20&port=8443&secret=ee9c1d1f316f97608561eeac49af7d0e2c706574726f766963682e7275",
+  "sent_at": "2026-12-30T02:01:00.130401+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=153.70.231.10&port=8443&secret=eedaa7e3261e4771aa9a36bdc4d0057f18706574726f766963682e7275",
+  "sent_at": "2026-12-30T02:01:00.130401+00:00"
+ },
+ {
+  "link": "https://t.me/proxy?server=153.70.231.22&port=8443&secret=eeea71e9682cc0567c88e93adf88a2ff68706574726f766963682e7275",
+  "sent_at": "2026-12-30T02:01:00.130401+00:00"
  }
 ]
