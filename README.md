@@ -1,4 +1,4 @@
-# 📊 نتایج استخراج: (آخرین بروزرسانی: 03:02 11-10-1405)
+# 📊 نتایج استخراج: (آخرین بروزرسانی: 08:49 11-10-1405)
 
 
 
@@ -40,26 +40,26 @@
 
 | # | سرور (Server) | پورت (Port) | وضعیت | لینک پروکسی |
 |---|---------------|-------------|-------|-------------|
-| 1 | `mine.talebi.co.uk` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=mine.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d) |
-| 2 | `85.133.219.38` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.38&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 3 | `dl.aapks.app` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=dl.aapks.app&port=443&secret=eeb9368cadbd8a756073e33cd2598dbef2646c2e6161706b732e617070) |
-| 4 | `cakes.cedarbakes.com` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=cakes.cedarbakes.com&port=8443&secret=eebfa51c6df79b8b6e88757b06c07b94b86f616b2e74617276656e6c6f6769632e636f6d) |
-| 5 | `bb344b9595dd.zireno.ir` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=bb344b9595dd.zireno.ir&port=8443&secret=ee8744138c0a20b16a8219153c242e8a177777772e646967696b616c612e636f6d) |
-| 6 | `mmd.mci.abrdns.com` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=mmd.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 7 | `62.60.184.192` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.192&port=2053&secret=79e344818749bd7ac519130220c25d09) |
-| 8 | `62.60.184.100` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.100&port=2053&secret=79e344818749bd7ac519130220c25d09) |
-| 9 | `176.117.107.69` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=176.117.107.69&port=443&secret=ee5955bbee60d4677e134aeb7616d85b2c7777772e6d6963726f736f66742e636f6d) |
-| 10 | `62.60.184.63` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 11 | `fgkj9.ir.meli-n13.info` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=fgkj9.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 12 | `mashti.just-money.co.uk` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=mashti.just-money.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09) |
-| 13 | `65.109.161.78` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=65.109.161.78&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 14 | `212.108.98.4` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=212.108.98.4&port=8443&secret=dd1603010200010001fc030386e24c3add) |
-| 15 | `rudmoain.co.uk` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d) |
-| 16 | `chak-chak.kemerovo.online` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 17 | `79.137.196.223` | `2443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=79.137.196.223&port=2443&secret=eeeed28dc05b23b7ccba27a3d352abf1467c7777772e636c6f7564666c6172652e636f6d) |
-| 18 | `j7nf.ir.meli-n13.info` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=j7nf.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 19 | `62.60.184.145` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.145&port=2053&secret=79e344818749bd7ac519130220c25d09) |
-| 20 | `62.60.184.107` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 1 | `permiiium.lavazemi2.co.uk` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=permiiium.lavazemi2.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d) |
+| 2 | `62.60.184.200` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.200&port=2096&secret=79e344818749bd7ac519130220c25d09) |
+| 3 | `mashtibash.vafadari.co.uk` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=mashtibash.vafadari.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09) |
+| 4 | `85.133.196.130` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.196.130&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 5 | `87.248.144.151` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.151&port=8880&secret=dd1603010200010001fc030386e24c3add) |
+| 6 | `parts.kemerovo.online` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c) |
+| 7 | `87.248.144.81` | `2083` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09) |
+| 8 | `caboched.caesarism.genomic.siphuncle.vientiane.hapka.info` | `46124` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=caboched.caesarism.genomic.siphuncle.vientiane.hapka.info&port=46124&secret=4cc9acb8dcf18a94c0723d8f9ad27389) |
+| 9 | `62.60.184.137` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.137&port=2096&secret=79e344818749bd7ac519130220c25d09) |
+| 10 | `paydar.goooalir.co.uk` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=paydar.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 11 | `62.60.184.104` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.104&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 12 | `85.133.219.112` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.112&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 13 | `server2.esantion.info` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=server2.esantion.info&port=443&secret=00000000000000000000000000000000) |
+| 14 | `spring.ashwren.xyz` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=spring.ashwren.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275) |
+| 15 | `62.60.184.191` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.191&port=2053&secret=79e344818749bd7ac519130220c25d09) |
+| 16 | `62.60.184.46` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.46&port=2096&secret=79e344818749bd7ac519130220c25d09) |
+| 17 | `server63.server-space52.info` | `2020` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=server63.server-space52.info&port=2020&secret=00000000000000000000000000000000) |
+| 18 | `62.60.223.95` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.223.95&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 19 | `server.api.mur-mur.cv` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=server.api.mur-mur.cv&port=443&secret=1603010200010001fc030386e24c3add) |
+| 20 | `opalhorizon.sorrelbay.xyz` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=opalhorizon.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275) |
 
 
 > **💡 نکته**: این جدول فقط نمونه‌ای از پروکسی‌هاست. برای دسترسی به لیست کامل و به‌روز، فایل [proxy.txt](proxy.txt) را دانلود کنید.
