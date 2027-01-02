@@ -1,4 +1,4 @@
-# 📊 نتایج استخراج: (آخرین بروزرسانی: 08:19 12-10-1405)
+# 📊 نتایج استخراج: (آخرین بروزرسانی: 09:01 12-10-1405)
 
 
 
@@ -40,26 +40,26 @@
 
 | # | سرور (Server) | پورت (Port) | وضعیت | لینک پروکسی |
 |---|---------------|-------------|-------|-------------|
-| 1 | `85.133.200.73` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.73&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 2 | `62.60.184.100` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.100&port=2053&secret=79e344818749bd7ac519130220c25d09) |
-| 3 | `87.248.144.91` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=87.248.144.91&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 4 | `67.159.52.118` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d) |
-| 5 | `85.133.200.170` | `2083` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.170&port=2083&secret=79e344818749bd7ac519130220c25d09) |
-| 6 | `85.133.219.139` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.139&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 7 | `range-sal.browncolor.info` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=range-sal.browncolor.info&port=8443&secret=1603010200010001fc030386e24c3add) |
-| 8 | `new2.lambforkebeb.co.uk` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=new2.lambforkebeb.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09) |
-| 9 | `152.44.44.133` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=152.44.44.133&port=443&secret=ee74f6feeccaba4ced3c2057328addd5b6636c6f7564666c6172652e636f6d) |
-| 10 | `tamarwood.com` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=tamarwood.com&port=8443&secret=eecaca4ccb0d6f41c58aef1775be47badc616c646572706174682e6272656e6b746563682e636f6d) |
-| 11 | `62.60.184.143` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.143&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 12 | `www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info` | `88` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d) |
-| 13 | `33o.ir.meli-n13.info` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=33o.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 14 | `62.60.184.116` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.116&port=2096&secret=79e344818749bd7ac519130220c25d09) |
-| 15 | `catalog.tamarwood.com` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=ee57a44892b9e8b3f0b1d9b39fadc78ea9616c646572706174682e6272656e6b746563682e636f6d) |
-| 16 | `194.26.211.70` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=194.26.211.70&port=8443&secret=00000000000000000000000000000000) |
-| 17 | `pinemeadow.paperteapot.com` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d) |
-| 18 | `beacon.heronglade.space` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=beacon.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275) |
-| 19 | `birchbrook.dornavolt.com` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=birchbrook.dornavolt.com&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d) |
-| 20 | `85.133.200.194` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.194&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 1 | `85.133.200.133` | `2096` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.133&port=2096&secret=79e344818749bd7ac519130220c25d09) |
+| 2 | `hey.foltmeingop.co.uk` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=hey.foltmeingop.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09) |
+| 3 | `85.133.219.38` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.38&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 4 | `91.234.147.7.aprawood.ir` | `2020` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=91.234.147.7.aprawood.ir&port=2020&secret=00000000000000000000000000000000) |
+| 5 | `harry-butter.my-miner.info` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=harry-butter.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09) |
+| 6 | `pack.talebi.co.uk` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=pack.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d) |
+| 7 | `boro.poolaki.co.uk` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=boro.poolaki.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 8 | `85.133.200.200` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 9 | `179.253.93.108` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=179.253.93.108&port=8443&secret=ee93d50b8b7f420a87bb45e12efef4413174676368392e6a6c706f6b63752d3665332d636d632e696e6b) |
+| 10 | `85.133.199.200` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.199.200&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 11 | `85.133.200.70` | `2053` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.70&port=2053&secret=79e344818749bd7ac519130220c25d09) |
+| 12 | `85.133.200.218` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.218&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 13 | `otp.telehelp.one` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=otp.telehelp.one&port=443&secret=ee48f7567458cf3a72f872535c1a1cf88b6f74702e74656c6568656c702e6f6e65) |
+| 14 | `1.1.1.1.forwarding-co.site` | `443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=1.1.1.1.forwarding-co.site&port=443&secret=00000000000000000000000000000000) |
+| 15 | `studio.harborkiln.com` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=studio.harborkiln.com&port=8443&secret=eee8ef05f93ea342c9373a9c51aa77d29862617972696467652e76616c656e6361726f6173742e636f6d) |
+| 16 | `85.133.196.45` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.196.45&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 17 | `62.60.184.156` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=62.60.184.156&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 18 | `85.133.219.135` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.135&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 19 | `85.133.200.205` | `8880` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.200.205&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 20 | `85.133.219.129` | `8443` | ✅ فعال | [لینک پروکسی](https://t.me/proxy?server=85.133.219.129&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 
 
 > **💡 نکته**: این جدول فقط نمونه‌ای از پروکسی‌هاست. برای دسترسی به لیست کامل و به‌روز، فایل [proxy.txt](proxy.txt) را دانلود کنید.
